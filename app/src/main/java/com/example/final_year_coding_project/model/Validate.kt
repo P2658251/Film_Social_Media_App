@@ -54,7 +54,7 @@ class Validate {
 
             val isReviewShortEnough = reviewBody.length <= 1000
             if (!isReviewShortEnough)
-                return ValidateResponse(false, "Your review is too long it needs to be at most 100 characters. \nCurrently ${reviewBody.length}")
+                return ValidateResponse(false, "Your review is too long it needs to be at most 1000 characters. \nCurrently ${reviewBody.length}")
 
             return ValidateResponse(true)
         }

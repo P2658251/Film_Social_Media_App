@@ -6,7 +6,7 @@ import androidx.lifecycle.MutableLiveData
 import com.google.firebase.firestore.FieldValue
 import com.google.firebase.firestore.FirebaseFirestore
 
-class Database {
+class   Database {
     private val database: FirebaseFirestore by lazy {
         FirebaseFirestore.getInstance()
     }
